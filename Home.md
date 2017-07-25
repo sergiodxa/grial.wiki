@@ -13,7 +13,7 @@ Grial also provide you with connectors you can use to consume many data sources 
   - [File structure](https://github.com/sergiodxa/grial/wiki/File-structure)
   - <s>Defining the schema</s>
   - [Creating a connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector)
-    - [Using multi instances of a single connector](https://github.com/sergiodxa/grial/wiki/Using-multi-instances-of-a-single-connector)
+    - [Using multi instances of a single connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector#using-multi-instances-of-a-single-connector)
   - [Creating a model](https://github.com/sergiodxa/grial/wiki/Creating-a-model)
     - [Testing](https://github.com/sergiodxa/grial/wiki/Creating-a-model#testing)
   - [Creating a resolver](https://github.com/sergiodxa/grial/wiki/Creating-a-resolvers)
