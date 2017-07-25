@@ -11,7 +11,7 @@ Grial also provide you with connectors you can use to consume many data sources 
 - [Setup](https://github.com/sergiodxa/grial/wiki/Setup)
 - [File structure](https://github.com/sergiodxa/grial/wiki/File-structure)
 - Creating the API
-  - <s>Defining the schema</s>
+  - [<s>Defining the schema</s>](https://github.com/sergiodxa/grial/wiki/Defining-the-shema)
   - [Creating a connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector)
     - [Using multi instances of a single connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector#using-multi-instances-of-a-single-connector)
   - [Creating a model](https://github.com/sergiodxa/grial/wiki/Creating-a-model)
@@ -21,7 +21,7 @@ Grial also provide you with connectors you can use to consume many data sources 
 - Customization
   - [<s>Custom config with `grial.config.js`</s>](https://github.com/sergiodxa/grial/wiki/Custom-config-with-grial.config.js)
   - [<s>Programmatically usage</s>](https://github.com/sergiodxa/grial/wiki/Programmatically-usage)
-    - [<s>Integration with Express</s>](https://github.com/sergiodxa/grial/wiki/Integration with Express)
+    - [<s>Integration with Express</s>](https://github.com/sergiodxa/grial/wiki/Integration-with-Express)
 - Deployment
   - [Deploy to ZEIT Now](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now)
     - [Configuration file](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now#configuration-file)
