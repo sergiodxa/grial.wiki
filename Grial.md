@@ -1,1 +1,0 @@
-A Node.js framework for creating GraphQL API servers easily and without a lot of boilerplate.
