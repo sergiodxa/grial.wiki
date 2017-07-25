@@ -16,8 +16,8 @@ Grial also provide you with connectors you can use to consume many data sources 
     - [Using multi instances of a single connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector#using-multi-instances-of-a-single-connector)
   - [Creating a model](https://github.com/sergiodxa/grial/wiki/Creating-a-model)
     - [Testing](https://github.com/sergiodxa/grial/wiki/Creating-a-model#testing)
-  - [Creating a resolver](https://github.com/sergiodxa/grial/wiki/Creating-a-resolvers)
-    - [Testing](https://github.com/sergiodxa/grial/wiki/Creating-a-resolvers#testing)
+  - [Creating a resolver](https://github.com/sergiodxa/grial/wiki/Creating-a-resolver)
+    - [Testing](https://github.com/sergiodxa/grial/wiki/Creating-a-resolver#testing)
 - Deployment
   - [Deploy to ZEIT Now](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now)
     - [Configuration file](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now#configuration-file)
