@@ -9,8 +9,8 @@ Grial also provide you with connectors you can use to consume many data sources 
 
 ## Table of content
 - [Setup](https://github.com/sergiodxa/grial/wiki/Setup)
+- [File structure](https://github.com/sergiodxa/grial/wiki/File-structure)
 - Creating the API
-  - [File structure](https://github.com/sergiodxa/grial/wiki/File-structure)
   - <s>Defining the schema</s>
   - [Creating a connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector)
     - [Using multi instances of a single connector](https://github.com/sergiodxa/grial/wiki/Creating-a-connector#using-multi-instances-of-a-single-connector)
