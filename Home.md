@@ -22,6 +22,12 @@ Grial also provide you with connectors you can use to consume many data sources 
   - [<s>Custom config with `grial.config.js`</s>](https://github.com/sergiodxa/grial/wiki/Custom-config-with-grial.config.js)
   - [<s>Programmatically usage</s>](https://github.com/sergiodxa/grial/wiki/Programmatically-usage)
     - [<s>Integration with Express</s>](https://github.com/sergiodxa/grial/wiki/Integration-with-Express)
+- Connectors
+  - [Faker](https://github.com/sergiodxa/grial/tree/master/connector-faker)
+  - [File System](https://github.com/sergiodxa/grial/tree/master/connector-fs)
+  - [MongoDB](https://github.com/sergiodxa/grial/tree/master/connector-mongodb)
+  - [Redis](https://github.com/sergiodxa/grial/tree/master/connector-redis)
+  - [Rest](https://github.com/sergiodxa/grial/tree/master/connector-rest)
 - Deployment
   - [Deploy to ZEIT Now](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now)
     - [Configuration file](https://github.com/sergiodxa/grial/wiki/Deploy-to-ZEIT-Now#configuration-file)
