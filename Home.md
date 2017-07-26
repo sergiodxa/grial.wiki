@@ -21,6 +21,7 @@ Grial also provide you with connectors you can use to consume many data sources 
 - Customization
   - [<s>Custom config with `grial.config.js`</s>](https://github.com/sergiodxa/grial/wiki/Custom-config-with-grial.config.js)
   - [<s>Programmatically usage</s>](https://github.com/sergiodxa/grial/wiki/Programmatically-usage)
+    - [<s>Integration with Next.js</s>](https://github.com/sergiodxa/grial/wiki/Integration-with-Next.js)
     - [<s>Integration with Express</s>](https://github.com/sergiodxa/grial/wiki/Integration-with-Express)
 - Connectors
   - [Faker](https://github.com/sergiodxa/grial/tree/master/connector-faker)
