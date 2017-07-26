@@ -1,5 +1,8 @@
 Grial is a framework with a _little convention over configuration_ paradigm. You can basically do whatever you want inside your project directory but Grial ask you to follow a basic file convention.
 
+Aside of the below files you can create any other files, you can even split your API and application code in many little files and let this required files import them and use them internally.
+
+## Required files
 #### `./connectors.js` _(optional)_
 Data source connectors, they can be your own custom connectors or you can just re-export the Grial connectors you download from npm.
 
